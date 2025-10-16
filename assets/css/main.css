@@ -1,0 +1,69 @@
+/* ===== ESTILOS GENERALES MODESTA ===== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    background: var(--blanco);
+    color: var(--negro);
+    line-height: 1.6;
+}
+
+/* Header superior */
+.top-header {
+    background: var(--azul-marino);
+    color: var(--blanco);
+    text-align: center;
+    padding: 0.5rem;
+    font-weight: bold;
+    font-size: 0.9rem;
+    letter-spacing: 1px;
+}
+
+/* Contenedor principal */
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 1rem;
+}
+
+/* Secciones */
+.section {
+    padding: 3rem 0;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 2.5rem;
+    color: var(--azul-marino);
+    margin-bottom: 2rem;
+    font-weight: bold;
+}
+
+/* Footer */
+.footer {
+    background: var(--azul-marino);
+    color: var(--blanco);
+    text-align: center;
+    padding: 2rem 0;
+    margin-top: 3rem;
+}
+
+.footer p {
+    margin: 0.5rem 0;
+}
+
+.footer a {
+    color: var(--dorado);
+    text-decoration: none;
+    transition: var(--transicion-normal);
+}
+
+.footer a:hover {
+    color: var(--dorado-claro);
+    text-decoration: underline;
+}
